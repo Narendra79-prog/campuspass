@@ -1,4 +1,4 @@
-# CampusPass — Event Registration & Ticketing Platform
+# CampusPass - Event Registration & Ticketing Platform
 
 College event registration, ticketing, and check-in platform with QR codes, Razorpay payments, and role-based access control.
 
@@ -28,7 +28,7 @@ College event registration, ticketing, and check-in platform with QR codes, Razo
 | QR Scanner | html5-qrcode         |
 | Charts     | Recharts              |
 | PDF        | PDFKit                |
-
+-------------------------------------
 ## Quick Start
 
 ### 1. Prerequisites
@@ -89,7 +89,7 @@ FRONTEND_URL=http://localhost:5173
 ```
 
 ## API Endpoints
-
+----------------------------------------------------------------------------------
 | Method | Path                       | Role          | Description              |
 |--------|---------------------------|---------------|--------------------------|
 | POST   | /api/auth/login           | Public        | Login with email/password |
@@ -109,7 +109,7 @@ FRONTEND_URL=http://localhost:5173
 | GET    | /api/tickets/:id/pdf      | Authenticated | Download ticket PDF       |
 | GET    | /api/reports/sales        | Admin         | Sales report              |
 | GET    | /api/reports/checkins     | Admin         | Check-in report           |
-
+----------------------------------------------------------------------------------
 ## Project Structure
 
 ```
